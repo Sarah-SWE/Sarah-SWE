@@ -1,5 +1,8 @@
 
-# 💫 About Me:
+<h1 >
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" alt="🌷" width="40" height="40" />
+  About Me
+</h1>
 Software Engineering Student & MERN Stack Developer  <br>Learning & building web apps<br>Passionate about clean code and creative UI
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sarah-SWE&label=Profile%20Views&color=FC86BB&style=for-the-badge)
@@ -30,8 +33,5 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Sarah-SWE&theme=dark&hide_border=true" />
 </p>
 
-<h1 align="center">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" alt="💫" width="40" height="40" />
-  About Me
-</h1>
+
 
