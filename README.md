@@ -1,11 +1,3 @@
-# 🐍 Contribution Snake:
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
-  </picture>
-</p>
 # 💫 About Me:
 Software Engineering Student & MERN Stack Developer  <br>Learning & building web apps<br>Passionate about clean code and creative UI
 
@@ -26,4 +18,11 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
 <p align="center">
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Sarah-SWE&theme=dark&hide_border=true" />
 </p>
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+  </picture>
+</p>
