@@ -31,7 +31,7 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
 </p>
 
 <h1 align="center">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" alt="🌷" width="40" height="40" />
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" alt="💫" width="40" height="40" />
   About Me
 </h1>
 
