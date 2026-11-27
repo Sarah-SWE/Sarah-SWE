@@ -24,9 +24,7 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
 <p align="left"> <a href="https://www.linkedin.com/in/sarah-al-mherat" target="_blank" rel="noreferrer">
   <img src="https://skillicons.dev/icons?i=linkedin" width="28" height="28" alt="LinkedIn" title="LinkedIn" />
 </a>
-  <a href="mailto:sarahmherat@gmail.com" rel="noreferrer">
-    <img src="https://img.icons8.com/fluency/48/apple-mail.png" width="32" height="32" alt="Email" title="Email" />
-  </a>
+  <a href="mailto:sarahmherat@gmail.com" rel="noreferrer"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" title="Email" /></a>
 </p>
 
 
