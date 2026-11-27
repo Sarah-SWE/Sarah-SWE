@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/hasanmonsur/hasanmonsur/main/md-hasan-monsur-banner.png" alt="GitHub Banner showcasing a professional profile" width="100%">
+</div>
 # 💫 About Me:
 Software Engineering Student & MERN Stack Developer  <br>Learning & building web apps<br>Passionate about clean code and creative UI
 
