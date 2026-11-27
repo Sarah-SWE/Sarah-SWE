@@ -30,8 +30,8 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Sarah-SWE&theme=dark&hide_border=true" />
 </p>
 
-<h3 align="center">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="32" height="32" />
-  What do You Think ? Mind It, World is Faster Then Your Thinking
-</h3>
+<h1 align="center">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" alt="🌷" width="40" height="40" />
+  About Me
+</h1>
 
