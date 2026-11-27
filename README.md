@@ -1,5 +1,5 @@
 <h1 >
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.gif" alt="🌷" width="40" height="40" />
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f337/512.webp" alt="🌷" width="40" height="40" />
   About Me
 </h1>
 Software Engineering Student & MERN Stack Developer  <br>Learning & building web apps<br>Passionate about clean code and creative UI
