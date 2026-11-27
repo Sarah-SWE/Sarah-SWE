@@ -1,7 +1,3 @@
-<h3>
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="32" height="32" />
-  What do You Think ? Mind It, World is Faster Then Your Thinking
-</h3>
 
 # 💫 About Me:
 Software Engineering Student & MERN Stack Developer  <br>Learning & building web apps<br>Passionate about clean code and creative UI
@@ -34,4 +30,8 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Sarah-SWE&theme=dark&hide_border=true" />
 </p>
 
+<h3 align="center">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="32" height="32" />
+  What do You Think ? Mind It, World is Faster Then Your Thinking
+</h3>
 
