@@ -8,7 +8,7 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+    <img alt="snake animation" width="100%" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
   </picture>
 </p>
 
