@@ -3,6 +3,16 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sarah-SWE&label=Profile%20Views&color=FC86BB&style=for-the-badge)
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+
 ## 🌐 Socials:
 <p align="left"> <a href="https://www.linkedin.com/in/sarah-al-mherat" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
 
@@ -19,10 +29,4 @@ Software Engineering Student & MERN Stack Developer  <br>Learning & building web
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Sarah-SWE&theme=dark&hide_border=true" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
-  </picture>
-</p>
+
