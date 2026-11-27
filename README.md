@@ -1,6 +1,11 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/hasanmonsur/hasanmonsur/main/md-hasan-monsur-banner.png" alt="GitHub Banner showcasing a professional profile" width="100%">
-</div>
+# 🐍 Contribution Snake:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Sarah-SWE/Sarah-SWE/output/github-snake-dark.svg" />
+  </picture>
+</p>
 # 💫 About Me:
 Software Engineering Student & MERN Stack Developer  <br>Learning & building web apps<br>Passionate about clean code and creative UI
 
